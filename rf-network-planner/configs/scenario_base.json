@@ -1,0 +1,12 @@
+{
+  "frequency_mhz": 1800,
+  "noise_figure_db": 7,
+  "bandwidth_hz": 10000000,
+  "grid": {"min_lat": 40.4000, "max_lat": 40.4100, "min_lon": -3.7100, "max_lon": -3.6900, "rows": 21, "cols": 21, "elevation_m": 650},
+  "propagation_model": "cost231_hata",
+  "stations": [
+    {"id": "SITE_A", "lat": 40.4050, "lon": -3.7050, "height_m": 30, "eirp_dbm": 56, "azimuth_deg": 0, "beamwidth_deg": 120, "downtilt_deg": 4},
+    {"id": "SITE_B", "lat": 40.4050, "lon": -3.6950, "height_m": 25, "eirp_dbm": 54, "azimuth_deg": 180, "beamwidth_deg": 120, "downtilt_deg": 4},
+    {"id": "SITE_C", "lat": 40.3998, "lon": -3.7000, "height_m": 28, "eirp_dbm": 55, "azimuth_deg": 45, "beamwidth_deg": 90, "downtilt_deg": 3}
+  ]
+}
